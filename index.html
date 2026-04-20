@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.svg">
+</head>
+
+<body class="home">
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="">
+        </a>
+        <a href="index.html">
+            <p>Home</p>
+        </a>
+        <a href="reserveer.html">
+            <p>Reserveer</p>
+        </a>
+        <a href="contact.html">
+            <p>Contact</p>
+        </a>
+        <div id="hamburger">
+            <svg width="44" height="31" viewBox="0 0 44 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect y="26" width="44" height="5" rx="2.5" fill="#040404" />
+                <rect y="13" width="44" height="5" rx="2.5" fill="#040404" />
+                <rect width="44" height="5" rx="2.5" fill="#040404" />
+            </svg>
+        </div>
+        <ul id="menu">
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="reserveer.html">
+                <li>Reserveer</li>
+            </a>
+            <a href="contact.html">
+                <li>Contact</li>
+            </a>
+        </ul>
+    </header>
+    <video id="video" class="video" src="images/Sequence 02.mp4" controls></video>
+    <div id="teksts">
+        <div>wij hebben een video interview gemaakt over hoe mensen voedsel verspillen</div>
+        <br>
+            <div class="hometekst">Nederlanders verspillen thuis gemiddeld 33,4 kilo eten per persoon per jaar aan vast voedsel. Vooral bij brood, groente, fruit, aardappelen en zuivel is veel winst te behalen.
+    
+            </div> 
+    
+            <div class="hometekst">
+                Kopen wat je nodig hebt, precies op maat koken en eten en drinken op de juiste plek en bij de juiste temperatuur bewaren, helpt om voedselverspilling tegen te gaan. Hiermee kunnen consumenten hun milieu-impact verlagen.
+            </div>
+
+            <div class="hometekst">
+                <h1>Voorkom voedselverspilling en red eten met Yonder!</h1>
+                Wist je dat je op onze website overgebleven eten uit de kantine, zoals broodjes of andere eetbare producten, kunt
+                reserveren en ophalen voor een gereduceerde prijs? Het is een simpele en effectieve manier om voedselverspilling tegen
+                te gaan, geld te besparen en bij te dragen aan een duurzamere wereld.
+                Het probleem: Nederlanders verspillen te veel eten
+                Nederlanders gooien thuis gemiddeld 33,4 kilo vast voedsel per persoon per jaar weg. Brood, groente, fruit, aardappelen
+                en zuivel zijn de producten die het vaakst in de prullenbak belanden. Dit is niet alleen zonde van het eten zelf, maar
+                ook van de energie, het water en de grondstoffen die gebruikt zijn om het te produceren.
+                Onze oplossing: Red eten en bespaar geld
+                Bij Yonder geloven we dat kleine acties een groot verschil kunnen maken. Daarom hebben we een innovatieve oplossing
+                bedacht:
+                Reserveer overgebleven eten uit de kantine, zoals broodjes, salades of andere maaltijden.
+                Haal het op voor een goedkopere prijs.
+                Geniet van lekker eten en help tegelijkertijd voedselverspilling te verminderen.
+                Het is een win-win voor iedereen: jij bespaart geld, en we zorgen samen dat goed voedsel niet wordt weggegooid.
+                Doe mee en maak het verschil!
+                Voedselverspilling is een probleem waar we samen iets aan kunnen doen. Door bewuster om te gaan met ons eten en gebruik
+                te maken van initiatieven zoals die van Yonder, kunnen we een verschil maken. Bezoek onze website, reserveer vandaag nog
+                jouw maaltijd en help mee om Nederland een stukje duurzamer te maken!
+
+            </div>
+    
+            <a href="https://www.voedingscentrum.nl/encyclopedie/voedselverspilling.aspx#:~:text=Nederlanders%20verspillen%20thuis%20gemiddeld%2033%2C4%20kilo%20eten%20per,sinds%202013.%20Die%20daling%20lijkt%20nu%20te%20stagneren.">onze bron
+            </a>
+    </div>
+
+
+        <script>
+            document.getElementById('hamburger').addEventListener('click', function () {
+                this.classList.toggle('active');
+                document.getElementById('menu').classList.toggle('active');
+                document.getElementById('video').classList.toggle('no-pointer-events');
+                video.removeAttribute('controls');
+            });
+        </script>
+        <style>
+            .no-pointer-events {
+                pointer-events: none;
+            }
+        </style>
+</body>
+</html>

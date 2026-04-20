@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/logo.svg">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="">
+        </a>
+        <a href="index.html">
+            <p>Home</p>
+        </a>
+        <a href="reserveer.html">
+            <p>Reserveer</p>
+        </a>
+        <a href="contact.html">
+            <p>Contact</p>
+        </a>
+        <div id="hamburger">
+            <svg width="44" height="31" viewBox="0 0 44 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect y="26" width="44" height="5" rx="2.5" fill="#040404" />
+                <rect y="13" width="44" height="5" rx="2.5" fill="#040404" />
+                <rect width="44" height="5" rx="2.5" fill="#040404" />
+            </svg>
+        </div>
+        <ul id="menu">
+            <a href="index.html">
+                <li>Home</li>
+            </a>
+            <a href="reserveer.html">
+                <li>Reserveer</li>
+            </a>
+            <a href="contact.html">
+                <li>Contact</li>
+            </a>
+        </ul>
+    </header>
+    <h1>Contact</h1>
+    <form action="">
+        <label class="label" for="Naam">Naam</label><br>
+        <input type="text" name="Naam"><br>
+        <label class="label" for="E-mail">E-mail</label><br>
+        <input type="email" name="E-mail"><br>
+        <label class="label" for="Onderwerp">Onderwerp</label><br>
+        <input type="text" name="Onderwerp"><br>
+        <label class="label" for="Bericht">Bericht</label><br>
+        <textarea name="Bericht" id="" cols="30" rows="10"></textarea><br>
+        <input type="submit" value="Verstuur">
+    </form>
+    <script>
+        document.getElementById('hamburger').addEventListener('click', function () {
+            this.classList.toggle('active');
+            document.getElementById('menu').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
